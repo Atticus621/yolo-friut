@@ -1,0 +1,9 @@
+FruitData/
+FruitData_binary/
+FruitData_quad/
+runs/
+__pycache__/
+*.pyc
+yolo26n.pt
+yolov8m-cls.pt
+yolov8n-cls.pt

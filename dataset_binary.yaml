@@ -1,0 +1,10 @@
+# 苹果香蕉二分分类数据集配置
+path: ./Fruitdata_binary
+train: train
+val: val
+
+# Classes
+nc: 2
+names:
+  0: Apples
+  1: Bananas

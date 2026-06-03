@@ -1,0 +1,12 @@
+# 四分类数据集配置
+path: ./Fruitdata_quad
+train: train
+val: val
+
+# Classes
+nc: 4
+names:
+  0: Apples
+  1: Bananas
+  2: Grapes
+  3: Pineapples
